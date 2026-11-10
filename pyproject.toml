@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=64", "setuptools-scm>=8"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hndl"
+dynamic = ["version"]
+description = "A live process file system and I/O inspector for Linux"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "rich>=13.7",
+    "textual>=8.2,<9.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "psutil>=5.9",
+    "pytest>=8.0",
+    "pytest-asyncio>=0.24",
+]
+
+[project.scripts]
+hndl = "hndl.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools_scm]
+# Version is derived from git tags (e.g. v0.1.0).
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+addopts = "-q"
+markers = [
+    "integration: exercises real kernel facilities (ptrace, /proc)",
+]

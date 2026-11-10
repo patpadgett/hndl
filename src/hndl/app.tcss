@@ -1,0 +1,175 @@
+Screen {
+    background: $surface;
+    color: $text;
+}
+
+Header {
+    background: $panel;
+    color: $text;
+}
+
+#status {
+    height: 1;
+    padding: 0 1;
+    background: $panel;
+    color: $text-muted;
+    text-wrap: nowrap;
+    text-overflow: ellipsis;
+}
+
+#filter {
+    height: 1;
+    border: none;
+    padding: 0 1;
+    background: $boost;
+    color: $text;
+}
+
+#filter:focus {
+    background: $primary 30%;
+    color: $text;
+}
+
+#processes {
+    height: 45%;
+    min-height: 6;
+    border: round $primary;
+    background: $surface;
+    scrollbar-size-vertical: 1;
+    scrollbar-size-horizontal: 1;
+    scrollbar-background: $surface;
+    scrollbar-color: $panel;
+    scrollbar-color-hover: $primary;
+}
+
+#handles {
+    height: 1fr;
+    min-height: 5;
+    border: round $primary;
+    background: $surface;
+    scrollbar-size-vertical: 1;
+    scrollbar-size-horizontal: 1;
+    scrollbar-background: $surface;
+    scrollbar-color: $panel;
+    scrollbar-color-hover: $primary;
+}
+
+#processes:focus,
+#handles:focus {
+    border: round $accent;
+}
+
+#detail {
+    height: 1;
+    padding: 0 1;
+    background: $panel;
+    color: $text;
+    text-wrap: nowrap;
+    text-overflow: ellipsis;
+}
+
+DataTable > .datatable--header {
+    background: $panel;
+    text-style: bold;
+}
+
+Footer {
+    background: $panel;
+    color: $text-muted;
+}
+
+ReleaseScreen,
+KillScreen,
+HelpScreen {
+    align: center middle;
+    background: $background 70%;
+}
+
+.dialog {
+    width: 86;
+    max-width: 96%;
+    height: auto;
+    max-height: 90%;
+    padding: 1 2;
+    background: $surface;
+    border: thick $primary;
+}
+
+.danger-dialog {
+    border: thick $error;
+}
+
+.dialog-title {
+    text-style: bold;
+    margin-bottom: 1;
+    color: $text;
+}
+
+.meta {
+    color: $text-muted;
+}
+
+.path {
+    background: $boost;
+    color: $text;
+    padding: 0 1;
+    margin: 1 0;
+}
+
+.danger {
+    color: $error;
+    text-style: bold;
+    margin-top: 1;
+}
+
+.reason {
+    color: $error;
+    text-style: bold;
+    margin-top: 1;
+}
+
+.warning-list {
+    color: $warning;
+    margin-top: 1;
+}
+
+.buttons {
+    height: auto;
+    align-horizontal: right;
+    margin-top: 1;
+}
+
+.buttons Button {
+    margin-left: 1;
+}
+
+Checkbox {
+    margin-top: 1;
+}
+
+.hint {
+    color: $text-muted;
+    height: 1;
+    margin-top: 1;
+}
+
+#help-dialog {
+    width: 104;
+    max-width: 96%;
+    height: 86%;
+}
+
+#help-scroll {
+    height: 1fr;
+    scrollbar-size-vertical: 1;
+    scrollbar-background: $surface;
+    scrollbar-background-hover: $surface;
+    scrollbar-background-active: $surface;
+    scrollbar-color: $panel;
+    scrollbar-color-hover: $primary;
+    scrollbar-color-active: $accent;
+}
+
+#help-scroll Markdown {
+    background: transparent;
+}
