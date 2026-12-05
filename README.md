@@ -159,3 +159,7 @@ using Textual's headless driver, so no TTY is required.
 - cgroup/container grouping.
 - Mount awareness and guided unmount.
 - aarch64 detach.
+
+## License
+
+MIT. See `LICENSE`.
