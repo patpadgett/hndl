@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import pytest
 
+from hndl import __version__
 from hndl.cli import main
 
 
@@ -9,7 +10,7 @@ def test_version_exits_zero(capsys: pytest.CaptureFixture[str]) -> None:
     with pytest.raises(SystemExit) as excinfo:
         main(["--version"])
     assert excinfo.value.code == 0
-    assert "hndl 0.1.0" in capsys.readouterr().out
+    assert f"hndl {__version__}" in capsys.readouterr().out
 
 
 def test_demo_once_renders_a_table(capsys: pytest.CaptureFixture[str]) -> None:
